@@ -1,0 +1,21 @@
+j327v_samsung_eclipse
+
+* TWRP-A11+ * twrp_ - Click to open
+
+|__ prebuilt
+
+|__ recovery/......
+
+| Android.mk -------------------------------- twrp_eclipse
+
+|||||||||||||||||||| -------------------------- COMMON_LUNCH_CHOICES := twrp_eclipse -eng
+
+| AndroidProducts.mk --------------- twrp_eclipse
+
+| BoardConfig.mk --------------- device/samsung/eclipse
+
+| device.mk --------------- device/samsung/eclipse
+
+| twrp_eclipse.mk --------------- ..... vendor/twrp/config/common.mk
+
+| Any other files you need.
