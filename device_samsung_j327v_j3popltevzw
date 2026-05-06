@@ -1,0 +1,21 @@
+device_samsung_j327v_j3popltevzw
+
+* TWRP-A11+ * twrp_ - Click to open
+
+|__ prebuilt
+
+|__ recovery/......
+
+| Android.mk -------------------------------- twrp_j327v_j3popltevzw
+
+|||||||||||||||||||| -------------------------- COMMON_LUNCH_CHOICES := twrp_j327v_j3popltevzw -eng
+
+| AndroidProducts.mk --------------- twrp_j327v_j3popltevzw
+
+| BoardConfig.mk --------------- device/samsung/j327v_j3popltevzw
+
+| device.mk --------------- device/samsung/j327v_j3popltevzw
+
+| twrp_j327v_j3popltevzw.mk --------------- ..... vendor/twrp/config/common.mk
+
+| Any other files you need.
